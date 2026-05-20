@@ -9,8 +9,7 @@ This project transforms raw sales data into actionable insights using KPI engine
 
 ## Dashboard Preview
 
-![Dashboard Preview](screenshots/dashboard-overview.png)
-
+![Project 03 SS](/Project03SS.png)
 ---
 
 # Business Problem
