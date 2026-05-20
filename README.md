@@ -78,43 +78,6 @@ This dashboard solves that challenge by providing interactive business intellige
 
 ---
 
-# Project Architecture
-
-```plaintext
-adidas-sales-analysis-dashboard/
-│
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── external/
-│
-├── dashboard/
-│   └── Adidas_Sales_Analysis.pbix
-│
-├── screenshots/
-│   └── dashboard-overview.png
-│
-├── reports/
-│   ├── business-insights.md
-│   └── executive-summary.md
-│
-├── notebooks/
-│   └── exploratory_data_analysis.ipynb
-│
-├── docs/
-│   ├── architecture.md
-│   └── dashboard-design.md
-│
-├── deployment/
-│   └── powerbi-service-guide.md
-│
-├── .gitignore
-├── LICENSE
-└── README.md
-```
-
----
-
 # Project Workflow
 
 ```plaintext
@@ -144,17 +107,6 @@ Business Insight Generation
 
 ---
 
-# Future Improvements
-
-- AI-powered sales forecasting
-- Customer segmentation analytics
-- Real-time API integration
-- Automated report generation
-- Mobile dashboard optimization
-- Advanced drill-through reporting
-
----
-
 # Portfolio Highlights
 
 This project demonstrates:
@@ -179,7 +131,7 @@ This project demonstrates:
 **Aditya Saxena**  
 Data Analytics & Business Intelligence Enthusiast
 
-LinkedIn: https://www.linkedin.com/in/aditya-saxena-data-analyst
+LinkedIn: https://www.linkedin.com/in/adityasaxena2556
 
 ---
 
