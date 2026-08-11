@@ -7,7 +7,7 @@ This project transforms raw sales data into actionable insights using KPI engine
 
 ---
 
-## Dashboard Preview
+## Dashboard Preview [[Live Preview](https://app.powerbi.com/view?r=eyJrIjoiODA1MTQ0MDktZTcwOC00ZDE1LTkzODktZDZkMzZhNGE1NDEwIiwidCI6IjU5ZWI1MThjLTc1MjgtNDBhNy04ZDhjLWFkZGMxZjI5YjBlYSJ9 "PowerBI Live")]
 
 ![Project 03 SS](/Project03SS.png)
 ---
